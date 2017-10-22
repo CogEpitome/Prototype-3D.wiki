@@ -7,3 +7,19 @@ As of yet, the project is highly unpolished and neither the game nor the code re
 
 The current build can usually be found on google drive.
 https://drive.google.com/open?id=0Bztj531hCXGyTk9VdTNoWF9Zak0
+
+To do:
+-Fix spawn height algorithm to allow for bottom row values
+-Enemy collision
+-Enemy paths/vertical movement
+
+-Wave number text
+-Score related visuals
+
+-Configure control setup
+-Add SFX
+-Add music
+
+-Main menu
+-Difficulty setting
+-Balance difficulty and difficulty curve
