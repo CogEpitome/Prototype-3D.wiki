@@ -9,6 +9,8 @@ The current build can usually be found on google drive.
 https://drive.google.com/open?id=0Bztj531hCXGyTk9VdTNoWF9Zak0
 
 To do:
+-Credits
+
 -Fix spawn height algorithm to allow for bottom row values
 -Enemy collision
 -Enemy paths/vertical movement
