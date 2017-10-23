@@ -11,11 +11,11 @@ https://drive.google.com/open?id=0Bztj531hCXGyTk9VdTNoWF9Zak0
 To do:
 
 -Credits
--Comment code
+-Comment code (WIP)
 -Exception handling
 
--Fix spawn height algorithm to allow for bottom row values
--Enemy collision
+-Fix spawn height algorithm to allow for bottom row values (done)
+-Enemy collision (done)
 -Enemy paths/vertical movement
 
 -Wave number text
