@@ -16,7 +16,7 @@ To do:
 
 -Fix spawn height algorithm to allow for bottom row values (done)
 -Enemy collision (done)
--Enemy paths/vertical movement
+-Enemy paths/vertical movement(done)
 
 -Wave number text
 -Score related visuals
@@ -25,6 +25,6 @@ To do:
 -Add SFX
 -Add music
 
--Main menu
--Difficulty setting
--Balance difficulty and difficulty curve
+-Main menu(done)
+-Difficulty setting(done)
+-Balance difficulty and difficulty curve(updated)
